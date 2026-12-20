@@ -1,0 +1,49 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+.netrc
+/.streamlit/secrets.toml
+.envrc
+.pypirc
+.npmrc
+.aws/
+credentials.json
+secrets.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated reports and workstation files
+/data/*.csv
+/data/*.json
+/data/backups/
+/reports/*.png
+/reports/*.log
+.matplotlib/
+.DS_Store
+
+# Local append-only forecast archive and SQLite sidecar files
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.bak
+*.backup
+/backups/
+/.updates/

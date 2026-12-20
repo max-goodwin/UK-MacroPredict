@@ -1,0 +1,31 @@
+name: Linux release checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+          cache: pip
+      - name: Install and check dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Verify the public snapshot manifest
+        run: python -B -c "from pathlib import Path; from src.snapshot_manifest import verify_manifest; verify_manifest(Path('public_data'), 'public')"
+      - name: Run tests, including the offline public dashboard
+        run: python -B -m unittest discover -s tests -v

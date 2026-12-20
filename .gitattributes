@@ -1,0 +1,3 @@
+# The public manifest hashes exact file bytes. Keep the checked-in snapshot's LF endings.
+/public_data/*.csv text eol=lf
+/public_data/*.json text eol=lf

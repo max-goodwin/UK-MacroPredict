@@ -1,0 +1,17 @@
+{
+  "indicator": "Great Britain retail sales volume, including automotive fuel",
+  "publisher": "Office for National Statistics",
+  "series_id": "J5EK",
+  "dataset_id": "DRSI",
+  "frequency": "monthly",
+  "unit": "Volume index (2024 = 100)",
+  "source_url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5ek/drsi/data",
+  "source_page": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j5ek/drsi",
+  "latest_observation_date": "2026-11-01",
+  "latest_observation_period": "2026-11",
+  "retrieved_at_utc": "2026-12-20T22:01:18+00:00",
+  "advertised_latest_period": "2026-11",
+  "release_date": "2026-12-18",
+  "next_scheduled_release_date": "2027-01-22",
+  "status": "Latest observation matches the ONS response metadata. Next scheduled release is pending."
+}

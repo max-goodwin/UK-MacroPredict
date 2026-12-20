@@ -1,0 +1,19 @@
+{
+  "indicator": "UK unemployment rate, ages 16 and over",
+  "publisher": "Office for National Statistics",
+  "series_id": "MGSX",
+  "dataset_id": "LMS",
+  "frequency": "Rolling three months, published monthly (ONS label is the middle month)",
+  "unit": "% of the economically active population",
+  "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms/data",
+  "source_page": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+  "latest_observation_date": "2026-09-01",
+  "latest_observation_period": "2026-09",
+  "retrieved_at_utc": "2026-12-20T22:01:14+00:00",
+  "advertised_latest_period": "2026-09",
+  "release_date": "2026-12-15",
+  "next_scheduled_release_date": "2027-01-19",
+  "status": "Latest observation matches the ONS response metadata. Next scheduled release is pending.",
+  "latest_window_start": "2026-08-01",
+  "latest_window_end": "2026-10-31"
+}

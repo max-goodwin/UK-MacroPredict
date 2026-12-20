@@ -1,0 +1,17 @@
+{
+  "indicator": "UK monthly real GDP (output approach)",
+  "publisher": "Office for National Statistics",
+  "series_id": "ECY2",
+  "dataset_id": "MGDP",
+  "frequency": "monthly",
+  "unit": "Index (2024 = 100)",
+  "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ecy2/mgdp/data",
+  "source_page": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ecy2/mgdp",
+  "latest_observation_date": "2026-10-01",
+  "latest_observation_period": "2026-10",
+  "retrieved_at_utc": "2026-12-20T22:01:14+00:00",
+  "advertised_latest_period": "2026-10",
+  "release_date": "2026-12-11",
+  "next_scheduled_release_date": "2027-01-15",
+  "status": "Latest observation matches the ONS response metadata. Next scheduled release is pending."
+}

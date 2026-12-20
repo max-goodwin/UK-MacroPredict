@@ -1,0 +1,17 @@
+{
+  "indicator": "UK all-items CPI annual inflation",
+  "publisher": "Office for National Statistics",
+  "series_id": "D7G7",
+  "dataset_id": "MM23",
+  "frequency": "monthly",
+  "unit": "%",
+  "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/data",
+  "source_page": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+  "latest_observation_date": "2026-11-01",
+  "latest_observation_period": "2026-11",
+  "retrieved_at_utc": "2026-12-20T22:01:14+00:00",
+  "advertised_latest_period": "2026-11",
+  "release_date": "2026-12-16",
+  "next_scheduled_release_date": "2027-01-20",
+  "status": "Latest observation matches the ONS response metadata. Next scheduled release is pending."
+}
